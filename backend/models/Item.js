@@ -24,7 +24,7 @@ const itemSchema = new mongoose.Schema(
     },
     modelNumber: {
       type: String,
-      required: [true, "Model number is required"],
+      required: [true, "Model number is Required"],
       trim: true,
     },
     imageUrl: {

@@ -1,4 +1,3 @@
-import { model } from "mongoose";
 import { useState } from "react";
 
 function ItemForm({ initialValues, onSubmit, submitText }) {
@@ -54,7 +53,7 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
         required
       />
 
-      <label>Model Number</label>
+      <label>Model number</label>
       <input name="modelNumber" value={formData.modelNumber} onChange={handleChange} required />
 
       <label>Image URL</label>
